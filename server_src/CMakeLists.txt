@@ -207,7 +207,9 @@ if(WIN32 AND VRPN_USE_NIDAQ)
 #	list(APPEND SRV_TEST_SOURCES nidaqServer.cpp) # missing getOptClean
 endif()
 
-set(SRV_SERVER_SOURCES)
+set(SRV_SERVER_SOURCES
+	seer_localization_server.C
+)
 
 ###
 # Tests
